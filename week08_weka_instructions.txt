@@ -1,0 +1,16 @@
+Instructions for Week 8 (Weka classification experiments):
+
+1. Start Weka Explorer -> Preprocess -> Open dataset (ARFF/CSV).
+2. For ID3 (SimpleCart/DecisionStump) and J48:
+   - Choose "Classify" tab -> Classifier -> trees -> J48 (for C4.5/J48)
+   - Use 10-fold cross-validation, run.
+   - Observe: Accuracy, Confusion Matrix, Kappa statistic, Entropy (per-node info gain visible in tree).
+   - To extract if-then rules: right-click result -> visualize tree or use J48 to print tree and convert to rules.
+3. For NaiveBayes:
+   - Choose bayes -> NaiveBayes; run same evaluation, compare output.
+4. For k-NN:
+   - Choose lazy -> IBk, set K value, evaluate.
+5. Plot ROC curves:
+   - In "Result list" select classifier result -> "Visualize threshold curve" for each class.
+6. Compare classifiers by accuracy, kappa, ROC AUC and confusion matrix; note which performs best/worst and justify based on dataset characteristics (continuous vs categorical, attribute independence, class imbalance).
+7. Save screenshots of trees, confusion matrices and ROC plots for report.

@@ -1,0 +1,10 @@
+Instructions for Week 9 (Weka clustering):
+
+1. Open Weka Explorer -> Preprocess -> Load dataset (numeric attributes recommended).
+2. Cluster tab -> Choose SimpleKMeans:
+   - Set number of clusters (k) and runs; run for different k values.
+   - Observe centroids, cluster sizes, and "Sum of squared errors" reported.
+3. Use "Cluster assignments" in "Preprocess" to add cluster index as attribute for inspection.
+4. Try other clusterers (EM, HierarchicalClusterer) to compare results.
+5. Use "Visualize" panel to plot clusters (choose two attributes or use principal components).
+6. Record SSE for different k, inspect centroids to interpret clusters, and save cluster visualizations for report.
